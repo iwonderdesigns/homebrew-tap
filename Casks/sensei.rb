@@ -1,6 +1,6 @@
 cask "sensei" do
-  version "0.16.0"
-  sha256 "2b753a0b6d0c93b110d85ac1915da5dfafa5999e1a45a422357c533be2f590b1"
+  version "0.17.1"
+  sha256 "743ceb36389cf6ec5aa6d9755b9b6ce999430154328d811efbb445ab2c048b3a"
 
   url "https://github.com/kshehadeh/sensei/releases/download/v#{version}/Sensei_#{version}_darwin_arm64.zip"
   name "Sensei"
