@@ -1,6 +1,6 @@
 cask "sensei" do
-  version "0.19.0"
-  sha256 "d50ce956688096de953070d695fcaf48b671fc28a1adbd97cfdf4bb003ff6b50"
+  version "0.19.1"
+  sha256 "1d892e06bbe185f5a395ccebd7f848a4d3d73bd47c165a2f6be505f6e724ede8"
 
   url "https://github.com/iwonderdesigns/sensei/releases/download/v#{version}/Sensei_#{version}_darwin_arm64.zip"
   name "Sensei"
