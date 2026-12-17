@@ -1,11 +1,11 @@
 cask "sensei" do
-  version "0.18.1"
-  sha256 "435d54436c313a27fdb01ab47bf51329efe01c77665aac099b38333696f3910a"
+  version "0.19.0"
+  sha256 "d50ce956688096de953070d695fcaf48b671fc28a1adbd97cfdf4bb003ff6b50"
 
-  url "https://github.com/kshehadeh/sensei/releases/download/v#{version}/Sensei_#{version}_darwin_arm64.zip"
+  url "https://github.com/iwonderdesigns/sensei/releases/download/v#{version}/Sensei_#{version}_darwin_arm64.zip"
   name "Sensei"
   desc "Menu bar companion and CLI for recordings, notes, secrets and agent memory"
-  homepage "https://github.com/kshehadeh/sensei"
+  homepage "https://github.com/iwonderdesigns/sensei"
 
   depends_on arch: :arm64
   depends_on macos: :sequoia
