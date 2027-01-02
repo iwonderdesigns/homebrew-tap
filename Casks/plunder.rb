@@ -1,6 +1,6 @@
 cask "plunder" do
-  version "0.4.2"
-  sha256 "b40f99e54c7f56df1b1b8f43533ae022c134695d0d2d288ac949c123f91f919a"
+  version "0.6.0"
+  sha256 "5d9c327184ceba654a8538ed298a38a4f3a48aac40f4fff678589e74019ceb84"
 
   url "https://github.com/iwonderdesigns/plunder/releases/download/v#{version}/Plunder-#{version}-arm64.dmg"
   name "Plunder"
